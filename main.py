@@ -30,7 +30,7 @@ def main() -> None:
     final = validate(ENTRY)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(final + "\n", encoding="utf-8")
-    print(f"toddler-negotiation ready final ({len(final)} chars): {final}")
+    print(f"toddler-negotiation ready final v4 ({len(final)} chars): {final}")
 
 
 if __name__ == "__main__":
